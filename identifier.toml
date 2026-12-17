@@ -1,0 +1,32 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "chile-rol-unico-nacional"
+crate = "chile-rol-unico-nacional"
+owner_team = "publicprojects-io/chile-rol-unico-nacional-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["12.345.678-5", "ok"],
+    ["12.345.678-4", "checksum"],
+    ["5", "length"],
+    ["12.345.678-k", "characters"],
+]
+
+[country]
+name = "Chile"
+name_en = "Chile"
+iso = "CL"
+
+[identifier]
+name = "Rol Único Nacional (RUN)"
+name_en = "Unique National Role (RUN)"
+reference_title = "RUT"
+reference_url = "https://en.wikipedia.org/wiki/RUT"
+description = "Seven or eight digits plus a trailing check character. The check character is computed with a Modulus-11 algorithm: each body digit, read right to left, is multiplied by a repeating weight sequence 2,3,4,5,6,7; the products are summed; the check value is 11 minus the sum's Modulus-11 remainder, where a result of 11 maps to 0 and a result of 10 maps to the letter K."
+where_found = "Printed on the Cédula de Identidad national ID card and required to register with FONASA (Fondo Nacional de Salud), Chile's public health-insurance fund, or a private Isapre."
+format = "Seven or eight digits plus a trailing check character. The check character is computed with a Modulus-11 algorithm: each body digit, read right to left, is multiplied by a repeating weight sequence 2,3,4,5,6,7; the products are summed; the check value is 11 minus the sum's Modulus-11 remainder, where a result of 11 maps to 0 and a result of 10 maps to the letter K."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateChileRolUnicoNacional"

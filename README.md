@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/chile-rol-unico-nacional-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/chile-rol-unico-nacional-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/chile-rol-unico-nacional-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [RUT](https://en.wikipedia.org/wiki/RUT)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`chile-rol-unico-nacional-c`](chile-rol-unico-nacional-c/) | [README](chile-rol-unico-nacional-c/README.md) | [spec](chile-rol-unico-nacional-c/spec/index.md) |
-| C++ | [`chile-rol-unico-nacional-cpp`](chile-rol-unico-nacional-cpp/) | [README](chile-rol-unico-nacional-cpp/README.md) | [spec](chile-rol-unico-nacional-cpp/spec/index.md) |
-| C# | [`chile-rol-unico-nacional-csharp`](chile-rol-unico-nacional-csharp/) | [README](chile-rol-unico-nacional-csharp/README.md) | [spec](chile-rol-unico-nacional-csharp/spec/index.md) |
-| Elixir | [`chile-rol-unico-nacional-elixir`](chile-rol-unico-nacional-elixir/) | [README](chile-rol-unico-nacional-elixir/README.md) | [spec](chile-rol-unico-nacional-elixir/spec/index.md) |
-| Go | [`chile-rol-unico-nacional-go`](chile-rol-unico-nacional-go/) | [README](chile-rol-unico-nacional-go/README.md) | [spec](chile-rol-unico-nacional-go/spec/index.md) |
-| Java | [`chile-rol-unico-nacional-java`](chile-rol-unico-nacional-java/) | [README](chile-rol-unico-nacional-java/README.md) | [spec](chile-rol-unico-nacional-java/spec/index.md) |
-| JavaScript | [`chile-rol-unico-nacional-javascript`](chile-rol-unico-nacional-javascript/) | [README](chile-rol-unico-nacional-javascript/README.md) | [spec](chile-rol-unico-nacional-javascript/spec/index.md) |
-| Kotlin | [`chile-rol-unico-nacional-kotlin`](chile-rol-unico-nacional-kotlin/) | [README](chile-rol-unico-nacional-kotlin/README.md) | [spec](chile-rol-unico-nacional-kotlin/spec/index.md) |
-| PHP | [`chile-rol-unico-nacional-php`](chile-rol-unico-nacional-php/) | [README](chile-rol-unico-nacional-php/README.md) | [spec](chile-rol-unico-nacional-php/spec/index.md) |
-| Python | [`chile-rol-unico-nacional-python`](chile-rol-unico-nacional-python/) | [README](chile-rol-unico-nacional-python/README.md) | [spec](chile-rol-unico-nacional-python/spec/index.md) |
-| Ruby | [`chile-rol-unico-nacional-ruby`](chile-rol-unico-nacional-ruby/) | [README](chile-rol-unico-nacional-ruby/README.md) | [spec](chile-rol-unico-nacional-ruby/spec/index.md) |
-| Rust | [`chile-rol-unico-nacional-rust`](chile-rol-unico-nacional-rust/) | [README](chile-rol-unico-nacional-rust/README.md) | [spec](chile-rol-unico-nacional-rust/spec/index.md) |
-| Swift | [`chile-rol-unico-nacional-swift`](chile-rol-unico-nacional-swift/) | [README](chile-rol-unico-nacional-swift/README.md) | [spec](chile-rol-unico-nacional-swift/spec/index.md) |
-| TypeScript | [`chile-rol-unico-nacional-typescript`](chile-rol-unico-nacional-typescript/) | [README](chile-rol-unico-nacional-typescript/README.md) | [spec](chile-rol-unico-nacional-typescript/spec/index.md) |
-| Zig | [`chile-rol-unico-nacional-zig`](chile-rol-unico-nacional-zig/) | [README](chile-rol-unico-nacional-zig/README.md) | [spec](chile-rol-unico-nacional-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/chile-rol-unico-nacional`](https://github.com/publicprojects-io/chile-rol-unico-nacional),
+administered by the `publicprojects-io/chile-rol-unico-nacional-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).
