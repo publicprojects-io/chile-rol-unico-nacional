@@ -35,7 +35,7 @@ Add the package to the dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:chile_rol_unico_nacional, "~> 0.1.0"}
+    {:chile_rol_unico_nacional, "~> 0.1.1"}
   ]
 end
 ```

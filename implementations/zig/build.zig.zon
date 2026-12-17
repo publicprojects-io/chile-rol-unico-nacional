@@ -1,6 +1,6 @@
 .{
     .name = .chile_rol_unico_nacional,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0x3836b3b133af0516, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},

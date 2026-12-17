@@ -36,14 +36,14 @@ Maven:
 <dependency>
   <groupId>io.publicprojects</groupId>
   <artifactId>chile-rol-unico-nacional-with-java</artifactId>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
 </dependency>
 ```
 
 Gradle:
 
 ```kotlin
-implementation("io.publicprojects:chile-rol-unico-nacional-with-java:0.1.0")
+implementation("io.publicprojects:chile-rol-unico-nacional-with-java:0.1.1")
 ```
 
 The package needs Java 17 or later. Its Java package is `io.publicprojects.chile_rol_unico_nacional` (the JPMS module has the same name), so it can be used alongside the other identifier packages of this family.

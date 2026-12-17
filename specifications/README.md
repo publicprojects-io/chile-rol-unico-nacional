@@ -1,7 +1,7 @@
 ---
 title: "chile-rol-unico-nacional-with-specifications"
 identifier: chile-rol-unico-nacional
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

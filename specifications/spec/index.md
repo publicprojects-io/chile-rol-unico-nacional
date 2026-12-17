@@ -1,7 +1,7 @@
 ---
 title: "Specification: Unique National Role (RUN) (Chile)"
 identifier: chile-rol-unico-nacional
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Unique National Role (RUN) — Rol Único Nacional (RUN) |
 | Country | Chile, ISO 3166 code `CL` |
 | Slug | `chile-rol-unico-nacional` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`chile-rol-unico-nacional`](https://github.com/publicprojects-io/chile-rol-unico-nacional/tree/main/implementations/rust) (Rust) |
 

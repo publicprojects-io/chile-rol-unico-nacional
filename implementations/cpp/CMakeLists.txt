@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(chile_rol_unico_nacional
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Unique National Role (RUN) of Chile"
   HOMEPAGE_URL "https://github.com/publicprojects-io/chile-rol-unico-nacional/tree/main/implementations/cpp"
   LANGUAGES CXX)

@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Unique National Role (RUN) (Chile)"
 identifier: chile-rol-unico-nacional
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -138,5 +138,5 @@ function digits_of(s):
 
 ## Source
 
-The reference implementation is section `chile-rol-unico-nacional` of `generator/defs/chile-rol-unico-nacional/defs/rust.rs` in the Rust
+The reference implementation is section `chile-rol-unico-nacional` of `chile-rol-unico-nacional/defs/rust.rs` in the Rust
 generator, emitted as the crate [`chile-rol-unico-nacional`](https://github.com/publicprojects-io/chile-rol-unico-nacional/tree/main/implementations/rust).

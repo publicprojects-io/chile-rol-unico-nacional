@@ -1,7 +1,7 @@
 ---
 title: "Requirements: Unique National Role (RUN) (Chile)"
 identifier: chile-rol-unico-nacional
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

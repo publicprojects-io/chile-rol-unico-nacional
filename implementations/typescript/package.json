@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/chile-rol-unico-nacional-with-typescript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Unique National Role (RUN) of Chile: format, embedded date and check digit where published.",
   "keywords": [
     "national-identifier",
